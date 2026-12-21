@@ -14,36 +14,6 @@
 
 ---
 
-## Profile Dashboard
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Focus Areas (Repository-Grounded)
-- Applied AI/ML prototypes
-- Computer Vision pipelines
-- Full-stack product builds
-- Developer tooling and DSA exploration
-- Open-source collaboration spaces
-- Rapid experimentation repositories
-
-</td>
-<td width="50%" valign="top">
-
-### Current Public Signals
-- Profile repository: `Deepika14145/Deepika14145`
-- Strong activity in 2025–2026 repos (AI + web + tools)
-- Popular collaborative repo: `QuickFactChecker`
-- Recent code-heavy updates: `CodeAtlas-AI`, `DSA`
-- Mix of Python, TypeScript/JavaScript, C++, Java, C#
-
-</td>
-</tr>
-</table>
-
----
-
 ## About
 
 I build practical software at the intersection of **AI models**, **computer vision**, and **product interfaces**. Across public repositories, the recurring pattern is consistent: start from a technical problem, prototype quickly, wire the system end-to-end, and make it usable via web UIs, APIs, dashboards, or demo deployments.
